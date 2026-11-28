@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Geek Store — Servicio Técnico de PCs, Consolas y Controles en Bogotá</title>
-<meta name="description" content="Reparación de PC, laptops, consolas y controles en Bogotá. Diagnóstico sin costo, garantía en cada reparación y seguimiento en tiempo real de tu equipo.">
+<title>Reparación de Consolas, PC y Controles en Bogotá | Geek Store</title>
+<meta name="description" content="Reparación de consolas PS5, PS4, Xbox y Nintendo Switch, controles con drift y computadores en Bogotá (Kennedy y Venecia). Diagnóstico sin costo y garantía.">
 <meta name="robots" content="index, follow">
 
 <link rel="canonical" href="https://reparaciones.geekstore.com.co">
@@ -46,11 +46,6 @@
         "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],
         "opens": "09:00",
         "closes": "19:00"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "645"
       }
     },
     {
@@ -70,11 +65,6 @@
         "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],
         "opens": "10:30",
         "closes": "20:00"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "645"
       }
     }
   ]
@@ -436,6 +426,11 @@
   @media (max-width:860px){
     .ig-gallery-grid{grid-template-columns:1fr; max-width:360px; margin:0 auto;}
   }
+
+/* Nov 2026: las imágenes llevan width/height (reservan su espacio y la
+   página no salta al cargar). Sin especificidad: si otra regla les da
+   alto, gana esa. */
+:where(img[width][height]) { height: auto; }
 </style>
 <!-- ============================================================
      ESTILO "PODER" (octubre 2026): el mismo look oscuro de la tienda
@@ -679,20 +674,20 @@
 <body>
 
 <nav>
-  <div class="logo"><img src="images/logo-oscuro.png" alt="Geek Store" style="height:36px; width:auto;"></div>
+  <div class="logo"><img width="496" height="113" src="images/logo-oscuro.png" alt="Geek Store" style="height:36px; width:auto;"></div>
   <a href="https://wa.me/573202324321?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20reparaciones" target="_blank" onclick="gtag('event','click_whatsapp',{'location':'nav'})" class="nav-cta" style="text-decoration:none;"><svg viewBox="0 0 32 32" width="18" height="18" fill="white" style="flex-shrink:0;"><path d="M16.001 3C9.373 3 4 8.373 4 15c0 2.625.86 5.055 2.317 7.024L4.06 29l7.184-2.212A11.94 11.94 0 0016 27c6.627 0 12-5.373 12-12S22.628 3 16.001 3zm.001 21.818c-1.94 0-3.75-.548-5.29-1.494l-.379-.225-4.263 1.313 1.34-4.148-.246-.393A9.766 9.766 0 016.182 15c0-5.421 4.398-9.818 9.819-9.818 5.421 0 9.818 4.397 9.818 9.818 0 5.421-4.397 9.818-9.818 9.818zm5.396-7.36c-.296-.148-1.75-.864-2.022-.963-.271-.099-.469-.148-.667.148-.198.296-.766.963-.939 1.16-.173.198-.346.223-.642.075-.296-.148-1.25-.461-2.38-1.469-.879-.784-1.472-1.753-1.645-2.05-.173-.297-.019-.457.13-.605.134-.133.297-.346.445-.519.148-.173.198-.297.297-.494.099-.198.05-.371-.025-.519-.075-.148-.667-1.608-.914-2.203-.24-.578-.485-.5-.667-.51-.173-.008-.371-.01-.569-.01s-.519.075-.791.371c-.271.297-1.037 1.014-1.037 2.475s1.062 2.87 1.21 3.068c.148.198 2.09 3.19 5.062 4.47.708.306 1.26.489 1.69.626.71.226 1.357.194 1.868.118.57-.085 1.75-.716 1.997-1.407.247-.692.247-1.284.173-1.407-.074-.124-.271-.198-.567-.346z"/></svg> WhatsApp</a>
 </nav>
 
 <!-- HERO -->
 <header class="hero hero-bg">
   <div class="hero-photos-bg">
-    <img src="images/hero-sede-kennedy.jpg" alt="Sede Kennedy" class="hero-bg-half-img">
-    <img src="images/hero-sede-venecia.jpg" alt="Sede Venecia" class="hero-bg-half-img">
+    <img width="666" height="855" src="images/hero-sede-kennedy.jpg" alt="Sede Kennedy" class="hero-bg-half-img">
+    <img width="792" height="900" src="images/hero-sede-venecia.jpg" alt="Sede Venecia" class="hero-bg-half-img">
   </div>
   <div class="hero-overlay"></div>
   <div class="hero-content-full">
     <div class="hero-badge"><span class="dot"></span> Diagnóstico sin costo</div>
-    <h1>Reparamos tu PC, consola o control.<br><span class="hero-highlight">Con garantía y seguimiento en tiempo real.</span></h1>
+    <h1>Reparación de consolas y PC en Bogotá.<br><span class="hero-highlight">Con garantía y seguimiento en tiempo real.</span></h1>
     <p class="lead"><span class="lead-full">Más de 18 años ayudando a miles de clientes en Bogotá. Repara con la tranquilidad de ver cada paso del proceso desde tu celular.</span><span class="lead-short">Más de 18 años ayudando a miles de clientes en Bogotá.</span></p>
     <div class="trust-row">
       <div class="trust-item">⭐⭐⭐⭐⭐ <span>4.9 en Google</span></div>
@@ -734,7 +729,7 @@
     <p class="section-sub">Desde un mantenimiento preventivo hasta el armado completo de tu PC gamer ideal.</p>
     <div class="services-grid">
       <div class="service-card">
-        <div class="thumb"><img loading="lazy" src="images/servicio-computadores-gamer.jpg" alt="Mantenimiento de computador gamer"></div>
+        <div class="thumb"><img width="575" height="717" loading="lazy" src="images/servicio-computadores-gamer.jpg" alt="Mantenimiento de computador gamer"></div>
         <div class="body"><div class="icn">⚡</div><h3>Computadores gamer</h3>
           <ul class="service-list">
             <li>Mantenimiento y limpieza de tarjeta gráfica</li>
@@ -746,7 +741,7 @@
         </div>
       </div>
       <div class="service-card">
-        <div class="thumb"><img loading="lazy" src="images/servicio-mantenimiento-pc.jpg" alt="Mantenimiento de computador de escritorio"></div>
+        <div class="thumb"><img width="578" height="681" loading="lazy" src="images/servicio-mantenimiento-pc.jpg" alt="Mantenimiento de computador de escritorio"></div>
         <div class="body"><div class="icn">🖥️</div><h3>De escritorio / portátiles</h3>
           <ul class="service-list">
             <li>Mantenimiento preventivo y limpieza interna</li>
@@ -759,9 +754,10 @@
         </div>
       </div>
       <div class="service-card">
-        <div class="thumb"><img loading="lazy" src="images/servicio-reparacion-consola-ps5.jpg" alt="Reparación de consola PS5"></div>
+        <div class="thumb"><img width="567" height="829" loading="lazy" src="images/servicio-reparacion-consola-ps5.jpg" alt="Reparación de consola PS5"></div>
         <div class="body"><div class="icn">🎮</div><h3>Consolas</h3>
           <ul class="service-list">
+            <li>PS5, PS4, Xbox Series X|S, Xbox One y Nintendo Switch</li>
             <li>Mantenimiento y cambio de pasta térmica de alto desempeño</li>
             <li>Aplicación de metal líquido (PS5)</li>
             <li>Reparación de fallas de encendido y video</li>
@@ -770,7 +766,7 @@
         </div>
       </div>
       <div class="service-card">
-        <div class="thumb"><img loading="lazy" src="images/servicio-reparacion-control.jpg" alt="Reparación de control"></div>
+        <div class="thumb"><img width="569" height="539" loading="lazy" src="images/servicio-reparacion-control.jpg" alt="Reparación de control"></div>
         <div class="body"><div class="icn">🕹️</div><h3>Controles</h3>
           <ul class="service-list">
             <li>Reparación de fallas de encendido</li>
@@ -788,7 +784,7 @@
 <!-- LAB SHOWCASE -->
 <section style="padding:0;">
   <div class="lab-banner" style="position:relative; width:100%; aspect-ratio:1800/792; overflow:hidden; max-height:600px;">
-    <img loading="lazy" src="images/laboratorio-geek-store.jpg" alt="Laboratorio Geek Store" style="width:100%; height:100%; object-fit:cover; object-position:center 40%;">
+    <img width="1800" height="792" loading="lazy" src="images/laboratorio-geek-store.jpg" alt="Laboratorio Geek Store" style="width:100%; height:100%; object-fit:cover; object-position:center 40%;">
     <div style="position:absolute; inset:0; background:linear-gradient(90deg, rgba(11,18,32,.85) 0%, rgba(11,18,32,.35) 55%, rgba(11,18,32,.1) 100%);"></div>
     <div style="position:absolute; left:24px; right:24px; top:50%; transform:translateY(-50%); max-width:1120px; margin:0 auto; right:0;">
       <div style="max-width:460px;">
@@ -842,7 +838,7 @@
         <div class="ft-row"><div class="ft-dot pending"></div><div><b style="color:#5B6B84">Entregado</b></div></div>
       </div>
       <div class="full-photos-label">🔧 Fotos de diagnóstico</div>
-      <div class="full-photos"><img src="images/seguimiento-diagnostico-1.jpg" style="border-radius:8px; object-fit:cover;"><img src="images/seguimiento-diagnostico-2.jpg" style="border-radius:8px; object-fit:cover;"><img src="images/seguimiento-diagnostico-3.jpg" style="border-radius:8px; object-fit:cover; object-position:center 30%;"></div>
+      <div class="full-photos"><img alt="Foto de diagnóstico de un equipo en reparación" width="567" height="829" src="images/seguimiento-diagnostico-1.jpg" style="border-radius:8px; object-fit:cover;"><img alt="Foto del proceso de reparación" width="579" height="829" src="images/seguimiento-diagnostico-2.jpg" style="border-radius:8px; object-fit:cover;"><img alt="Foto del equipo durante la revisión en el laboratorio" width="900" height="507" src="images/seguimiento-diagnostico-3.jpg" style="border-radius:8px; object-fit:cover; object-position:center 30%;"></div>
     </div>
   </div>
 </section>
@@ -856,15 +852,15 @@
     <p class="section-sub">Arrastra para comparar.</p>
     <div class="ba-grid">
       <div class="ba-slider" data-ba>
-        <img src="images/antes-disipador.jpg" alt="Disipador antes del mantenimiento">
-        <img class="ba-after" src="images/despues-disipador.jpg" alt="Disipador después del mantenimiento">
+        <img width="800" height="1421" src="images/antes-disipador.jpg" alt="Disipador antes del mantenimiento">
+        <img width="800" height="1421" class="ba-after" src="images/despues-disipador.jpg" alt="Disipador después del mantenimiento">
         <div class="ba-handle"></div>
         <div class="ba-label before">ANTES</div>
         <div class="ba-label after">DESPUÉS</div>
       </div>
       <div class="ba-slider" data-ba>
-        <img src="images/antes-ventiladores.jpg" alt="Ventiladores antes de la limpieza">
-        <img class="ba-after" src="images/despues-ventiladores.jpg" alt="Ventiladores después de la limpieza">
+        <img width="800" height="1421" src="images/antes-ventiladores.jpg" alt="Ventiladores antes de la limpieza">
+        <img width="800" height="1421" class="ba-after" src="images/despues-ventiladores.jpg" alt="Ventiladores después de la limpieza">
         <div class="ba-handle"></div>
         <div class="ba-label before">ANTES</div>
         <div class="ba-label after">DESPUÉS</div>
@@ -913,13 +909,13 @@
     </div>
     <div class="ig-gallery-grid" style="margin-top:16px; aspect-ratio:unset;">
       <div style="position:relative; aspect-ratio:4/3; border-radius:14px; overflow:hidden; box-shadow:0 8px 24px rgba(0,0,0,.08);">
-        <img loading="lazy" src="images/lab-taller-neon.jpg" alt="Reparación de laptop en el taller" style="width:100%; height:100%; object-fit:cover; object-position:center;">
+        <img width="617" height="511" loading="lazy" src="images/lab-taller-neon.jpg" alt="Reparación de laptop en el taller" style="width:100%; height:100%; object-fit:cover; object-position:center;">
       </div>
       <div style="position:relative; aspect-ratio:4/3; border-radius:14px; overflow:hidden; box-shadow:0 8px 24px rgba(0,0,0,.08);">
-        <img loading="lazy" src="images/lab-microsoldadura.jpg" alt="Microsoldadura bajo microscopio digital" style="width:100%; height:100%; object-fit:cover; object-position:center;">
+        <img width="529" height="708" loading="lazy" src="images/lab-microsoldadura.jpg" alt="Microsoldadura bajo microscopio digital" style="width:100%; height:100%; object-fit:cover; object-position:center;">
       </div>
       <div style="position:relative; aspect-ratio:4/3; border-radius:14px; overflow:hidden; box-shadow:0 8px 24px rgba(0,0,0,.08);">
-        <img loading="lazy" src="images/lab-metal-liquido.jpg" alt="Aplicación de metal líquido" style="width:100%; height:100%; object-fit:cover; object-position:center;">
+        <img width="579" height="829" loading="lazy" src="images/lab-metal-liquido.jpg" alt="Aplicación de metal líquido" style="width:100%; height:100%; object-fit:cover; object-position:center;">
       </div>
     </div>
   </div>
@@ -966,7 +962,7 @@
     <div class="loc-grid">
       <div class="loc-card">
         <div style="padding:0; overflow:hidden;">
-          <img loading="lazy" src="images/tarjeta-sede-kennedy.jpg" alt="Sede Geek Store" style="width:100%; height:auto; display:block;">
+          <img width="775" height="900" loading="lazy" src="images/tarjeta-sede-kennedy.jpg" alt="Sede Geek Store" style="width:100%; height:auto; display:block;">
         </div>
         <div class="loc-info">
           <h3>Sede Kennedy</h3>
@@ -979,7 +975,7 @@
       </div>
       <div class="loc-card">
         <div style="padding:0; overflow:hidden;">
-          <img loading="lazy" src="images/tarjeta-sede-venecia.jpg" alt="Sede Venecia" style="width:100%; height:auto; display:block;">
+          <img width="792" height="900" loading="lazy" src="images/tarjeta-sede-venecia.jpg" alt="Sede Venecia" style="width:100%; height:auto; display:block;">
         </div>
         <div class="loc-info">
           <h3>Sede Venecia</h3>
@@ -1027,7 +1023,7 @@
 <footer>
   <div class="foot-wrap">
     <div style="flex:1 1 240px;">
-      <div class="foot-logo"><img src="images/logo-oscuro.png" alt="Geek Store" style="height:34px; width:auto;"></div>
+      <div class="foot-logo"><img width="496" height="113" src="images/logo-oscuro.png" alt="Geek Store" style="height:34px; width:auto;"></div>
       <p style="max-width:240px;">Servicio técnico de PCs, consolas, controles y PCs gamer en Bogotá.</p>
     </div>
     <div style="flex:1 1 200px;">
